@@ -54,12 +54,12 @@
 
 ## Примеры результатов
 
+### FCOS model
+![FCOS inference](./mmdetection/artifacts/inference/vis/fcos_result.jpg)
 
-```markdown
-![FCOS inference](mmdetection/artifacts/inference/vis/fcos_result.jpg)
-
+### YOLO model
 ![YOLO inference](mmdetection/artifacts/inference/vis/yolo_result.jpg)
-```
+
 
 ## Итог
 
