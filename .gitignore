@@ -7,6 +7,7 @@ __pycache__/
 mmdetection/datasets
 mmdetection/work_dirs
 mmdetection/yolov8s.pt
+mmdetection/runs
 # C extensions
 *.so
 
